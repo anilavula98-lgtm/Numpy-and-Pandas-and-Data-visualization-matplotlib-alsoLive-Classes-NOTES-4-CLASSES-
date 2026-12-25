@@ -1,0 +1,36 @@
+import pandas as pd
+df=pd.read_csv("raw_ecommerce.csv")
+print(df.head())
+print(df.tail())
+print(df.shape)
+print(df.to_string())
+print(df.columns)
+print(df.describe())
+print(df.info())
+print(df.isnull())
+print(df.isnull().sum())
+# identify the duplicate records in the dataset this tells entire data
+print(df.duplicated().sum())
+# identify the duplicate recors in a column 
+print(df["OrderID"].duplicated().sum())
+# storing before removing the duplicate reocords in a new variable
+df1=df.drop_duplicates(subset=["OrderID"],keep='first')
+print(df1.shape)
+# so from now onwards we have to use df1,df has all 100 datas
+# cleaning starts:
+#creating list for easy to clen
+text_columns=["CustomerName", "City","Product","Category","PaymentMethod","OrderStatus"]
+for col in text_columns:
+    df1[col]=df1[col].astype(str).str.strip()
+    df1["CustomerName"]=df1["CustomerName"].str.title()
+    df1["City"]=df1["City"].str.title()
+    df1["Category"]=df1["Category"].str.title()
+    df1["Product"]=df1["Product"].str.title()
+    df1["PaymentMethod"]=df1["PaymentMethod"].str.title()
+    df1["OrderStatus"]=df1["OrderStatus"].str.title()
+    print(df1.head())
+# date replacing with correct format
+df1["OrderDate"]=pd.to_datetime(df1["OrderDate"],format="%d-%m-%y",
+                                 errors="coerce")
+# want to see single column details
+print(df["OrderDate"].head())

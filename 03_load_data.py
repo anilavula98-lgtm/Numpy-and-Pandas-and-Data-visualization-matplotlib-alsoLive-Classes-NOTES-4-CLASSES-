@@ -1,0 +1,10 @@
+import pandas as pd
+df=pd.read_excel("Loan_Credit_Risk_Messy_Dataset_22000.xlsx")
+print(df.head(15))
+print(df.tail())
+print(df.shape)
+print(df.columns)
+print(df.describe())
+print(df.info())
+print(df.to_string())
+print(df.dtypes)

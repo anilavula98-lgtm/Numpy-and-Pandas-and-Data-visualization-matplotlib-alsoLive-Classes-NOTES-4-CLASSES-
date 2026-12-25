@@ -1,0 +1,101 @@
+OrderID,OrderDate,CustomerName,City,Product,Category,Quantity,UnitPrice,Discount,PaymentMethod,OrderStatus,CustomerEmail
+ORD0001,27-02-2025,Ananya Rao,Pune,Notebook Pack,Stationery,2,249,0,Net Banking,Delivered,ananya.rao@outlook.com
+ORD0002,05-08-2025,Ananya Rao,Bengaluru,Keyboard,Electronics,2,1299,0,Credit Card,Returned,ananya.rao@outlook.com
+ORD0003,03-08-2025,Kiran Kumar,  BENGALURU ,Office Chair,Furniture,3,6499,0,Cash on Delivery,Pending,kiran.kumar@gmail.com
+ORD0004,23-05-2025,Priya Reddy,Mumbai,Coffee Mug,Home,1,250.77,0.1,Debit Card,Delivered,priya.reddy@outlook.com
+ORD0005,14-02-2025,Divya Shetty,Hyderabad,Backpack,Accessories,1,1499,0.1,Credit Card,Delivered,divya.shetty@outlook.com
+ORD0006,24-01-2025,,Mumbai,Headphones,Electronics,1,1999,0,Debit Card,Cancelled,neha.verma@yahoo.com
+ORD0007,06-07-2025,Priya Reddy,Delhi,Coffee Mug,Home,2,299,0,Credit Card,Returned,priya.reddy@outlook.com
+ORD0008,06-05-2025,Priya Reddy,hyderabad,Backpack,Accessories,3,1499,0.05,Debit Card,Delivered,priya.reddy@outlook.com
+ORD0009,28-04-2025,Manoj Gupta,Bengaluru,Coffee Mug,Home,4,299,0.05,Debit Card,Shipped,
+ORD0010,13-09-2025,Sneha Patel,Mysuru,Water Bottle,Home,3,399,0.1,Net Banking,Cancelled,sneha.patel@outlook.com
+ORD0011,24-07-2025,Arjun Nair,Mumbai,Water Bottle,Home,5,399,0,Credit Card,Shipped,arjun.nair@gmail.com
+ORD0012,05-08-2025,Suresh Babu, CHENNAI,Backpack,Accessories,4,1499,0.15,Debit Card,Returned,suresh.babu@outlook.com
+ORD0013,06-01-2025,Neha Verma,Hyderabad,USB Cable,Electronics,3,199,0.1,Debit Card,Cancelled,rahul.sharmagmail.com
+ORD0014,22-03-2025,Vikram Singh,Bengaluru,Headphones,Electronics,5,1999,0,Debit Card,Returned,vikram.singh@outlook.com
+ORD0015,12-04-2025,Priya Reddy,Delhi,Water Bottle,Home,5,399,0,Debit Card,Cancelled,priya.reddy@outlook.com
+ORD0016,18-03-2025,Rahul Sharma,Delhi,Headphones,Electronics,2,2301.26,0,Cash on Delivery,Delivered,rahul.sharma@gmail.com
+ORD0017,30-09-2025,Kavya Menon,Chennai,Water Bottle,Home,4,"?1,299",0.05,Net Banking,Returned,kavya.menon@yahoo.com
+ORD0018,05-08-2025,Kiran Kumar,Mumbai,Headphones,Electronics,4,1999,0.1,Net Banking,Cancelled,kiran.kumar@yahoo.com
+ORD0019,03-03-2025,Kiran Kumar,mUmBaI ,Keyboard,Electronics,3,1327.02,0.05,UPI,Delivered,kiran.kumar@gmail.com
+ORD0020,28-04-2025,,Bengaluru,Coffee Mug,Home,1,299,0.1,Cash on Delivery,Shipped,rahul.sharma@outlook.com
+ORD0021,04-10-2025,Priya Reddy,Mysuru,Notebook Pack,Stationery,4,249,0.05,UPI,Cancelled,priya.reddy@gmail.com
+ORD0022,01-07-2025,Sneha Patel,Kochi,Desk Lamp,Home,,899,0,Cash on Delivery,Pending,sneha.patel@gmail.com
+ORD0023,25-02-2025,Kiran Kumar,Mumbai,Notebook Pack,Stationery,5,249,0.15,Debit Card,Cancelled,kiran.kumar@gmail.com
+ORD0024,08-05-2025,Manoj Gupta,Hyderabad,Desk Lamp,Home,5,953.71,10%,Credit Card,Shipped,manoj.gupta@gmail.com
+ORD0025,28-07-2025,Vikram Singh,Mysuru,Notebook Pack,Stationery,4,249,0.05,UPI,Cancelled,vikram.singh@yahoo.com
+ORD0026,16-05-2025,Asha Rao,PUNE,Headphones,Electronics,4,1999,0.15,Credit Card,Pending,asha.rao@gmail.com
+ORD0027,22-04-2025,Ananya Rao,Bengaluru,Coffee Mug,Home,1,296.22,0.05,Net Banking,Delivered,ananya.rao@gmail.com
+ORD0028,05-Apr-25,Rahul Sharma,Hyderabad,Notebook Pack,Stationery,4,287.87,0.05,Net Banking,Delivered,rahul.sharma@outlook.com
+ORD0029,11-02-2025,Sneha Patel,Delhi,Headphones,Electronics,2,1999,0.1,Debit Card,Cancelled,sneha.patel@gmail.com
+ORD0030,09-03-2025,Neha Verma,Pune,Desk Lamp,Home,3,899,0,Cash on Delivery,Returned,priya@
+ORD0031,21-02-2025,Rahul Sharma,Mumbai,USB Cable,Electronics,3,199,0.1,Credit Card,Pending,rahul.sharma@gmail.com
+ORD0032,26-05-2025,Priya Reddy,Mysuru,USB Cable,Electronics,3,199,0,Net Banking,Pending,priya.reddy@outlook.com
+ORD0033,23-02-2025,Asha Rao,Chennai,Headphones,Electronics,1,599,0.05,Debit Card,Returned,asha.rao@yahoo.com
+ORD0034,18-04-2025,Rohit Das,Delhi,Notebook Pack,Stationery,3,249,0.1,UPI,Cancelled,rohit.das@gmail.com
+ORD0035,22-05-2025,Ananya Rao, bengaluru,Coffee Mug,Home,2,299,0.1,Cash on Delivery,Returned,ananya.rao@gmail.com
+ORD0036,07-08-2025,Divya Shetty,Bengaluru,Keyboard,Electronics,1,1299,0.05,UPI,Pending,divya.shetty@outlook.com
+ORD0037,17-03-2025,Sneha Patel,Chennai,Wireless Mouse,Electronics,3,599,0,Credit Card,Shipped,
+ORD0038,22-02-2025,Arjun Nair,Kochi,Office Chair,Furniture,2,6499,0.05,Credit Card,Cancelled,arjun.nair@gmail.com
+ORD0039,2025.06.11,Priya Reddy,Delhi,Backpack,Accessories,2,1499,0,UPI,Cancelled,priya.reddy@yahoo.com
+ORD0040,24-04-2025,Kiran Kumar,Mysuru,Coffee Mug,Home,3,299,0.05,UPI,delivered,kiran.kumar@gmail.com
+ORD0041,24-07-2025,Arjun Nair,Pune,Keyboard,Electronics,3,1299,0.15,Net Banking,Pending,arjun.nair@outlook.com
+ORD0042,15-01-2025,Rahul Sharma,KOCHI ,Water Bottle,Home,5,399,0.1,UPI,Returned,rahul.sharma@gmail.com
+ORD0043,11-08-2025,Arjun Nair,Delhi,Backpack,Accessories,5,1499,0,Net Banking,Shipped,arjun.nair@yahoo.com
+ORD0044,11-05-2025,Ananya Rao,Kochi,Wireless Mouse,Electronics,5,599,0.05,Cash on Delivery,Delivered,ananya.rao@yahoo.com
+ORD0045,19-06-2025,,Delhi,Keyboard,Electronics,3,1299,0.15,Cash on Delivery,Pending,suresh.babu@yahoo.com
+ORD0046,07-03-2025,Kiran Kumar,Kochi,Backpack,Accessories,2,1499,0.1,Net Banking,Delivered,kiran.kumar@yahoo.com
+ORD0047,05-06-2025,Meena Iyer,Mumbai,Backpack,Accessories,0,1499,0.1,Cash on Delivery,Cancelled,meena.iyer@yahoo.com
+ORD0048,20-04-2025,Divya Shetty,Mysuru,Water Bottle,Home,1,399,0.1,Credit Card,Pending,divya.shetty@gmail.com
+ORD0049,26-04-2025,Kavya Menon,Mumbai,Water Bottle,Home,1,476.24,,Cash on Delivery,Returned,kavya.menon@yahoo.com
+ORD0050,10-04-2025,Rohit Das,Kochi,Desk Lamp,Home,4,899,0,Cash on Delivery,Shipped,rohit.das@gmail.com
+ORD0051,01-04-2025,Kavya Menon,Mysuru,Wireless Mouse,electronics,5,599,0,Credit Card,Cancelled,kavya.menon@yahoo.com
+ORD0052,29-09-2025,Divya Shetty,Delhi,Desk Lamp,Home,5,899,0.15,Cash on Delivery,Shipped,divya.shetty@outlook.com
+ORD0053,01-09-2025,Vikram Singh,Pune,Notebook Pack,Stationery,3,249,0.15,Credit Card,Pending,vikram.singh@outlook.com
+ORD0054,14-08-2025,Rahul Sharma,mysuru,Notebook Pack,Stationery,3,249,0,Credit Card,Shipped,rahul.sharma@gmail.com
+ORD0055,16-07-2025,Rohit Das,Chennai,Notebook Pack,Stationery,1,249,0.1,Cash on Delivery,Cancelled,rohit.das@outlook.com
+ORD0056,01-02-2025,Kiran Kumar,Kochi,Backpack,Accessories,5,1499,0,Cash on Delivery,Cancelled,  ANANYA.RAO@GMAIL.COM 
+ORD0057,04-01-2025,Arjun Nair,Pune,Backpack,Accessories,4,1499,0.05,Credit Card,Pending,arjun.nair@yahoo.com
+ORD0058,12-08-2025,Vikram Singh,Bengaluru,Backpack,Accessories,3,unknown,0.15,Credit Card,Cancelled,vikram.singh@outlook.com
+ORD0059,07-03-2025,Suresh Babu,Bengaluru,Backpack,Accessories,5,1499,0,Cash on Delivery,Shipped,suresh.babu@gmail.com
+ORD0060,25-08-2025,Priya Reddy,Bengaluru,Headphones,Electronics,4,1999,0.15,Debit Card,Cancelled,priya.reddy@yahoo.com
+ORD0061,23-05-2025,Kavya Menon,Kochi,Headphones,Electronics,1,1999,0,Credit Card,Delivered,kavya.menon@yahoo.com
+ORD0062,21-01-2025,Kavya Menon,Bengaluru,Notebook Pack,Stationery,2,249,0.05,Credit Card,Cancelled,kavya.menon@gmail.com
+ORD0063,31/13/2025,Suresh Babu,Mumbai,Desk Lamp,Home,3,899,0.05,Net Banking,Delivered,suresh.babu@outlook.com
+ORD0064,25-03-2025,Meena Iyer,Hyderabad,Office Chair,Furniture,1,6499,0.15,Credit Card,Delivered,meena.iyer@yahoo.com
+ORD0065,05-05-2025,Rahul Sharma,Pune,Office Chair,Furniture,1,6499,0,Net Banking,Cancelled,rahul.sharma@yahoo.com
+ORD0066,09-07-2025,Rahul Sharma,Delhi,Wireless Mouse,Electronics,4,599,0,Debit Card,Cancelled,
+ORD0067,20-03-2025,Sneha Patel,Chennai,USB Cable,Electronics,3,199,0.15,Cash on Delivery,Returned,sneha.patel@yahoo.com
+ORD0068,18-05-2025,Arjun Nair,Mumbai,Keyboard,Electronics,3,1299,0.05,Net Banking,DELIVERED,arjun.nair@yahoo.com
+ORD0069,14-07-2025,Arjun Nair,Bengaluru,Desk Lamp,Home,3,899,0.05,Debit Card,Pending,arjun.nair@yahoo.com
+ORD0070,24-05-2025,Asha Rao,Pune,USB Cable,Electronics,1,199,0.05,Credit Card,Cancelled,asha.rao@gmail.com
+ORD0071,08-09-2025,,Mumbai,Desk Lamp,Home,4,899,0,Debit Card,Shipped,divya.shetty@gmail.com
+ORD0072,27-07-2025,Rohit Das,Mumbai,Headphones,Electronics,5,1999,0.1,Net Banking,Pending,rohit.das@yahoo.com
+ORD0073,30-06-2025,Rohit Das,Mysuru,Headphones,Electronics,3,1999,0,Credit Card,Pending,rohit.das@outlook.com
+ORD0074,03-03-2025,Rohit Das,Chennai,Notebook Pack,Stationery,2,249,0.1,upi,Returned,rohit.das@outlook.com
+ORD0075,25-05-2025,Rahul Sharma,Mumbai,Headphones,Electronics,2,1999,0.1,Net Banking,Shipped,rahul.sharma@gmail.com
+ORD0076,21-05-2025,Ananya Rao,Bengaluru,USB Cable, Electronics ,3,199,0.05,Cash on Delivery,Delivered,ananya.rao@outlook.com
+ORD0077,07-01-2025,Suresh Babu,Pune,Desk Lamp,Home,4,899,0.05,Debit Card,Cancelled,suresh.babu@gmail.com
+ORD0078,28-02-2025,Manoj Gupta,Hyderabad,Backpack,Accessories,4,1576.62,0,Credit Card,Returned,manoj.gupta@gmail.com
+ORD0079,05-06-2025,Rahul Sharma,Mumbai,Keyboard,Electronics,5,1299,0.05,Cash on Delivery,Cancelled,rahul.sharma@outlook.com
+ORD0080,not available,Meena Iyer,Kochi,Headphones,Electronics,5,1999,0,Credit Card,Pending,meena.iyer@gmail.com
+ORD0081,11-02-2025,Priya Reddy,Mumbai,Water Bottle,Home,5,319.63,0.15,Net Banking,Cancelled,priya.reddy@outlook.com
+ORD0082,30-05-2025,Ananya Rao,Mumbai,Headphones,Electronics,-2,1999,0.15,Credit Card,Pending,ananya.rao@gmail.com
+ORD0083,12-04-2025,Sneha Patel,Hyderabad,USB Cable,Electronics,2,199,0.1,UPI,Delivered,sneha.patel@gmail.com
+ORD0084,26-03-2025,Kavya Menon,Pune,Office Chair,Furniture,5,6499,0.15,Cash on Delivery,Pending,kavya.menon@gmail.com
+ORD0085,26-07-2025,Meena Iyer,Mysuru,Desk Lamp,Home,1,899,0.15,Debit Card,Returned,meena.iyer@outlook.com
+ORD0086,09-05-2025,Ananya Rao,Hyderabad,Notebook Pack,Stationery,5,249,0,Debit Card,Returned,ananya.rao@outlook.com
+ORD0087,21-01-2025,Kavya Menon,Chennai,Desk Lamp,Home,5,899,0.1,Net Banking,Cancelled,kavya.menon@gmail.com
+ORD0088,09-09-2025,Rahul Sharma,Mysuru,Coffee Mug,Home,4,299,0,Debit Card,Cancelled,rahul.sharma@gmail.com
+ORD0089,11-09-2025,Meena Iyer,Kochi,USB Cable,Electronics,1,-199,0.1,Debit Card,Delivered,meena.iyer@yahoo.com
+ORD0090,26-07-2025,Manoj Gupta,Bengaluru,USB Cable,Electronics,4,199,0.05,Debit Card,Returned,manoj.gupta@outlook.com
+ORD0091,13-09-2025,Neha Verma,Mysuru,Wireless Mouse,Electronics,2,599,0.05, Credit Card ,Cancelled,neha.verma@yahoo.com
+ORD0092,04-03-2025,Ananya Rao,Mumbai,Water Bottle,Home,3,399,0.15,Credit Card,Delivered,ananya.rao@gmail.com
+ORD0093,25-08-2025,Rahul Sharma,Chennai,Desk Lamp,Home,3,899,0.1,Cash on Delivery,Cancelled,rahul.sharma@yahoo.com
+ORD0094,05-05-2025,Vikram Singh,Chennai,Backpack,Accessories,2,1499,0.05,Debit Card,Cancelled,vikram.singh@gmail.com
+ORD0095,24-06-2025,Asha Rao,Pune,Wireless Mouse,Electronics,3,599,0.15,Cash on Delivery,In Transit,asha.rao@gmail.com
+ORD0096,05-09-2025,Arjun Nair,Delhi,USB Cable,Electronics,5,199,0.1,Credit Card,Returned,arjun.nair@gmail.com
+ORD0097,16-07-2025,Kiran Kumar,Kochi,Wireless Mouse,Electronics,3,599,0.15,Credit Card,Cancelled,kiran.kumar@yahoo.com
+ORD0098,19-01-2025,Priya Reddy,Delhi,Keyboard,Electronics,4,1512.27,0,Credit Card,Cancelled,priya.reddy@outlook.com
+ORD0099,21-03-2025,Rahul Sharma,Mysuru,Headphones,Electronics,3,1999,0.15,UPI,Pending,rahul.sharma@outlook.com
+ORD0010,13-09-2025,Sneha Patel,Mysuru,Water Bottle,Home,3,399,0.1,Net Banking,Cancelled,sneha.patel@outlook.com
